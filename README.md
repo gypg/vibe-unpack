@@ -203,7 +203,9 @@ archive/                        # 废弃内容
 
 ## License
 
-MIT（或按你的喜好）
+自本次变更起，gypg 原创的技能、文档和示例采用 [MITNC-1.1（No Capture）](LICENSE)。第 2 条列明受限主体，其他使用者可按协议商用。单独复制 `vibe-unpack/` 安装或分发时，请保留目录中的 [LICENSE](vibe-unpack/LICENSE)。
+
+此前取得的副本沿用原授权。第三方材料保留各自的版权声明与许可。
 
 ---
 
